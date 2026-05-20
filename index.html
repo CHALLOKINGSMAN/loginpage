@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>ChalloKingsman Login</title>
+
+<style>
+
+body{
+
+font-family: Arial;
+
+background: linear-gradient(
+to right,
+#000428,
+#004e92
+);
+
+display: flex;
+
+justify-content: center;
+align-items: center;
+
+height: 100vh;
+
+margin: 0;
+
+}
+
+/* LOGIN BOX */
+
+.login-box{
+
+background: white;
+
+padding: 30px;
+
+width: 340px;
+
+border-radius: 15px;
+
+box-shadow: 0px 0px 15px rgba(0,0,0,0.3);
+
+animation: fadeIn 1s ease;
+
+}
+
+/* TITLE */
+
+.login-box h2{
+
+text-align: center;
+
+margin-bottom: 20px;
+
+color: #004e92;
+
+}
+
+/* INPUTS */
+
+input{
+
+width: 100%;
+
+padding: 12px;
+
+margin-top: 10px;
+margin-bottom: 15px;
+
+border-radius: 8px;
+
+border: 1px solid gray;
+
+box-sizing: border-box;
+
+font-size: 15px;
+
+}
+
+/* PASSWORD BOX */
+
+.password-box{
+
+display: flex;
+
+gap: 10px;
+
+align-items: center;
+
+}
+
+.password-box input{
+
+flex: 1;
+
+}
+
+/* SHOW PASSWORD BUTTON */
+
+.show-btn{
+
+width: 60px;
+
+height: 45px;
+
+background: #135fba;
+
+font-size: 20px;
+
+padding: 0;
+
+}
+
+/* LOGIN BUTTON */
+
+button{
+
+width: 100%;
+
+padding: 12px;
+
+background: green;
+
+color: white;
+
+border: none;
+
+border-radius: 8px;
+
+cursor: pointer;
+
+font-size: 16px;
+
+transition: 0.3s;
+
+}
+
+button:hover{
+
+background: darkgreen;
+
+transform: scale(1.02);
+
+}
+
+/* ERROR */
+
+#error{
+
+color: red;
+
+text-align: center;
+
+margin-top: 10px;
+
+}
+
+/* FOOTER */
+
+.footer{
+
+text-align: center;
+
+margin-top: 15px;
+
+font-size: 13px;
+
+color: gray;
+
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+
+from{
+
+opacity: 0;
+transform: translateY(30px);
+
+}
+
+to{
+
+opacity: 1;
+transform: translateY(0);
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h2>
+
+🔐 Portfolio Login
+
+</h2>
+
+<!-- USERNAME -->
+
+<input type="text"
+id="username"
+placeholder="Enter Username">
+
+<!-- PASSWORD -->
+
+<div class="password-box">
+
+<input type="password"
+id="password"
+placeholder="Enter Password">
+
+
+</div>
+
+<!-- LOGIN BUTTON -->
+
+<button onclick="login()">
+
+Login
+
+</button>
+
+<!-- ERROR MESSAGE -->
+
+<p id="error"></p>
+
+<!-- FOOTER -->
+
+<div class="footer">
+
+Designed by CHALLOKINGSMAN
+
+</div>
+
+</div>
+
+<script>
+
+/* SHOW PASSWORD */
+
+function showPassword(){
+
+let password =
+document.getElementById("password");
+
+if(password.type === "password"){
+
+password.type = "text";
+
+}
+
+else{
+
+password.type = "password";
+
+}
+
+}
+
+/* LOGIN SYSTEM */
+
+function login(){
+
+let username =
+document.getElementById("username").value;
+
+let password =
+document.getElementById("password").value;
+
+/* DEFAULT LOGIN */
+
+if(username === "kingsman"
+&& password === "1234"){
+
+alert("Login Successful!");
+
+/* =========================================
+PASTE YOUR GITHUB WEBSITE LINK BELOW
+REPLACE THE LINK INSIDE " "
+========================================= */
+
+window.location.href =
+"https://challokingsman.github.io/challokingsmandesign/";
+
+/* ========================================= */
+
+}
+
+else{
+
+document.getElementById("error")
+.innerHTML =
+"Invalid Username or Password";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
